@@ -1,0 +1,97 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family: Arial, Helvetica, sans-serif;
+}
+
+/* HEADER */
+
+.header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 40px;
+border-bottom:1px solid #ddd;
+}
+
+.nav{
+display:flex;
+gap:20px;
+}
+
+.actions{
+display:flex;
+gap:15px;
+align-items:center;
+}
+
+/* BOTONES */
+
+.btn-outline{
+border:1px solid black;
+padding:8px 15px;
+border-radius:20px;
+background:white;
+}
+
+.btn-fill{
+background:black;
+color:white;
+padding:8px 15px;
+border:none;
+border-radius:20px;
+}
+
+/* CONTENEDOR PRINCIPAL */
+
+.container{
+display:flex;
+height:90vh;
+}
+
+/* LADO IZQUIERDO */
+
+.left{
+flex:1;
+background:linear-gradient(#1e3932,#006241);
+color:white;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+gap:20px;
+}
+
+.left h1{
+font-size:28px;
+}
+
+.buttons{
+display:flex;
+gap:15px;
+}
+
+/* LADO DERECHO */
+
+.right{
+flex:2;
+padding:50px;
+background:#f5f5f5;
+}
+
+/* GRID DE ICONOS */
+
+.grid{
+display:flex;
+flex-wrap:wrap;
+gap:30px;
+margin:30px 0;
+}
+
+.item{
+width:120px;
+text-align:center;
+font-size:14px;
+}
